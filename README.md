@@ -1,109 +1,187 @@
-# 👋 Hi, I'm Rutik Patil!
+\<!-- =============== HERO SECTION =============== -->
 
-### 📊 Aspiring Data Analyst | MCA Graduate | Python Enthusiast
+\<div align="center">
 
-Welcome to my GitHub profile!
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:172554,100:6D28D9&text=RUTIK%20PATIL&fontColor=00F5FF&fontSize=55&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20ENTHUSIAST&descAlignY=58&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:050816,50:172554,100:6D28D9\&text=RUTIK%20PATIL\&fontColor=00F5FF\&fontSize=55\&fontAlignY=38\&desc=DATA%20ANALYST%20%7C%20PYTHON%20ENTHUSIAST\&descAlignY=58\&descSize=17\&animation=fadeIn)" width="100%" />
 
-I'm an MCA graduate passionate about Data Analytics, programming, and transforming raw data into meaningful insights. I enjoy exploring datasets, solving problems, and building practical projects using modern technologies.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Universe!;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Turning+Raw+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Universe!;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Turning+Raw+Data+Into+Insights)" alt="Typing SVG" />
 
-My goal is to become a skilled Data Analyst by continuously learning, experimenting, and developing real-world projects.
+\<br/>
+
+\<a href="[https://github.com/rutikpatil7](https://github.com/rutikpatil7)">
+\<img src="[https://komarev.com/ghpvc/?username=rutikpatil7&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge](https://komarev.com/ghpvc/?username=rutikpatil7\&label=PROFILE%20VIEWS\&color=6D28D9\&style=for-the-badge)" alt="Profile Views"/>
+\</a>
+
+\<a href="[https://github.com/rutikpatil7?tab=followers](https://github.com/rutikpatil7?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/rutikpatil7?label=Followers&style=for-the-badge&color=00F5FF&labelColor=050816](https://img.shields.io/github/followers/rutikpatil7?label=Followers\&style=for-the-badge\&color=00F5FF\&labelColor=050816)" alt="Followers"/>
+\</a>
+
+\</div>
 
 ---
 
-## 🙋‍♂️ About Me
+\<!-- =============== ABOUT ME =============== -->
+
+## \<img src="[https://img.shields.io/badge/ABOUT-ME-6D28D9?style=for-the-badge](https://img.shields.io/badge/ABOUT-ME-6D28D9?style=for-the-badge)" />
+
+Hello! I'm **Rutik Patil**, an MCA graduate and aspiring Data Analyst passionate about discovering meaningful insights from data.
+
+I enjoy working with datasets, building analytical solutions, developing dashboards, and exploring technologies that solve real-world problems.
 
 - 🎓 MCA Graduate
 - 📊 Aspiring Data Analyst
-- 🐍 Interested in Python Programming and Data Analytics
-- 📈 Passionate about Data Visualization and Business Intelligence
-- 🗄️ Learning Database Management and SQL
-- 💡 Building practical projects to improve my technical skills
-- 🚀 Believe in continuous learning and improvement
+- 🐍 Learning Python for Data Analytics
+- 📈 Interested in Data Visualization & Business Intelligence
+- 🗄️ Exploring SQL and Database Management
+- 🚀 Building practical projects and improving my analytical skills
 
 ---
 
-## 🛠️ Technical Skills
+\<!-- =============== TECH STACK =============== -->
+
+## \<img src="[https://img.shields.io/badge/TECH-ARSENAL-6D28D9?style=for-the-badge](https://img.shields.io/badge/TECH-ARSENAL-6D28D9?style=for-the-badge)" />
 
 ### 🐍 Programming & Data Analysis
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,numpy](https://skillicons.dev/icons?i=python,numpy)" />
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\</p>
 
-### 🗄️ Database & Business Intelligence
+### 📊 Analytics & Business Intelligence
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\</p>
 
 ### 🌐 Web Technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,nodejs](https://skillicons.dev/icons?i=html,css,javascript,react,nodejs)" />
+\</p>
 
-### 💻 Development Tools
+### ⚙️ Tools & Platforms
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github,mongodb](https://skillicons.dev/icons?i=vscode,git,github,mongodb)" />
+\</p>
 
 ---
+
+\<!-- =============== FLOATING TECH ICONS =============== -->
+
+## ⚡ My Technology Universe
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=python,mysql,html,css,javascript,react,nodejs,mongodb,git,github,vscode&perline=6](https://skillicons.dev/icons?i=python,mysql,html,css,javascript,react,nodejs,mongodb,git,github,vscode\&perline=6)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/DATA%20ANALYTICS-00F5FF?style=for-the-badge&logo=databricks&logoColor=black](https://img.shields.io/badge/DATA%20ANALYTICS-00F5FF?style=for-the-badge\&logo=databricks\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-7C3AED?style=for-the-badge&logo=powerbi&logoColor=white](https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-7C3AED?style=for-the-badge\&logo=powerbi\&logoColor=white)"/>
+
+\</div>
+
+---
+
+\<!-- =============== LEARNING =============== -->
 
 ## 📚 Currently Learning
 
-- Advanced Python for Data Analytics
-- SQL Queries and Database Management
-- NumPy & Pandas for Data Manipulation
-- Excel for Data Analysis
-- Power BI for Interactive Dashboards
-- Statistics and Data Visualization
+- Advanced Python
+- NumPy & Pandas
+- SQL for Data Analytics
+- Microsoft Excel
+- Power BI Dashboards
+- Statistics & Data Visualization
+- Exploratory Data Analysis (EDA)
 
 ---
 
-## 🎯 Career Goals
+\<!-- =============== PROJECTS =============== -->
 
-- Become a professional Data Analyst.
-- Build real-world data analytics projects.
-- Develop strong analytical and problem-solving skills.
-- Master Python, SQL, Excel, and Power BI.
-- Transform complex datasets into actionable business insights.
+## 🚀 Featured Projects
 
----
+| Project Area        | Description                                |
+| ------------------- | ------------------------------------------ |
+| 📊 Data Analytics   | Exploring datasets and extracting insights |
+| 🐍 Python Projects  | Python programming and automation          |
+| 📈 Excel Dashboards | Reports and interactive dashboards         |
+| 🗄️ SQL Projects    | Database queries and data analysis         |
+| 💻 Web Development  | Responsive websites and applications       |
 
-## 📂 Featured Projects
-
-I'm continuously working on practical projects in:
-
-- 📊 Exploratory Data Analysis (EDA)
-- 🐍 Python Data Analysis
-- 📈 Excel Reports & Dashboards
-- 📉 Power BI Visualization
-- 🗄️ SQL Database Analysis
-- 💻 Programming & Web Development
-
-Check out my repositories to explore my projects and learning journey!
+**Explore my repositories:**
+[View All Projects →](https://github.com/rutikpatil7?tab=repositories)
 
 ---
 
-## 📊 GitHub Statistics
+\<!-- =============== GITHUB STATS =============== -->
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rutikpatil7&show_icons=true&theme=tokyonight&hide_border=true)
+## 📊 GitHub Performance Dashboard
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rutikpatil7&layout=compact&theme=tokyonight&hide_border=true)
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rutikpatil7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=7C3AED&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=rutikpatil7\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00F5FF\&icon_color=7C3AED\&text_color=FFFFFF)" />
 
-## 🤝 Let's Connect
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rutikpatil7&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=rutikpatil7\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00F5FF\&text_color=FFFFFF)" />
 
-📧 **Email:** [patilrutik2004@gmail.com](mailto:patilrutik2004@gmail.com)
-
-🐙 **GitHub:** [github.com/rutikpatil7](https://github.com/rutikpatil7)
+\</div>
 
 ---
 
-### 💡 My Motto
+\<!-- =============== 3D CONTRIBUTIONS =============== -->
 
-"Turning Data into Insights, and Ideas into Reality."
+## 🌌 3D Contribution Universe
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+\<div align="center">
+
+\<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub Contribution Graph"/>
+
+\</div>
+
+---
+
+\<!-- =============== SNAKE ANIMATION =============== -->
+
+## 🐍 Contribution Snake Animation
+
+\<div align="center">
+
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/rutikpatil7/rutikpatil7/output/github-contribution-grid-snake.svg)" width="100%"> \</picture>
+
+\</div>
+
+---
+
+\<!-- =============== CONNECT =============== -->
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="mailto\:patilrutik2004\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/rutikpatil7](https://github.com/rutikpatil7)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**📧 [patilrutik2004@gmail.com](mailto\:patilrutik2004@gmail.com)**
+
+\</div>
+
+---
+
+\<!-- =============== FOOTER =============== -->
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6D28D9,50:172554,100:050816\&height=120\&section=footer)"/>
+
+### 💡 "Turning Data Into Insights, One Project At A Time."
+
+**Thanks for visiting my GitHub profile! ⭐**
+
+\</div>
